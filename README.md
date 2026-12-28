@@ -21,6 +21,7 @@ configuration is frozen and identical for all series.
 | `results/tsbad_eva_official/Uni_BMPI_AD.csv` | Per-series results on TSB-AD-U-Eva (350 series), all official metrics, leaderboard format |
 | `results/tsbad_lockbox/` | Lockbox results on 320 held-out series: ranking, Wilcoxon tests, Friedman ranks, per-dataset table, two figures |
 | `results/tab/` | TAB results: all 1,635 univariate series, summary with confidence intervals, ablation on the 972 unseen series |
+| `results/runtime/` | Equal-condition timing of BMPI-AD and MSGeomAD on 94 TAB series (one process, same machine) |
 | `LICENSE` | Apache License 2.0 |
 
 Dependencies: `numpy`, `pandas`, `scipy`, `scikit-learn` (MiniBatchKMeans). All are already required by TSB-AD.
