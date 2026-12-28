@@ -3,7 +3,7 @@
 **Author:** Dmitry Parfenovich (ORCID [0009-0008-4222-624X](https://orcid.org/0009-0008-4222-624X)), Polish-Japanese Academy of Information Technology (PJATK), Warsaw, Poland
 **License:** Apache-2.0 (see `LICENSE`)
 **Category:** semi-supervised, statistical (non-neural), CPU only
-**Preprint:** to be added (Zenodo DOI)
+**Preprint:** [doi:10.5281/zenodo.25719536](https://doi.org/10.5281/zenodo.25719536)
 
 BMPI-AD scores each point of a univariate time series by combining several simple
 "pressure" channels (point, shape, nearest-neighbour and silence channels), putting
@@ -126,7 +126,7 @@ parallel and is not comparable with other entries.
   `7f97d34b0a05647b71b37526b3f3813761b900bc93d2a2cdb651daa68a974925`.
 * Out-of-benchmark check on TAB (PVLDB 2025): on 972 univariate TAB series that are not in TSB-AD-U,
   BMPI-AD improves on MSGeomAD by +0.037 VUS-PR (95% cluster bootstrap CI [+0.019, +0.071]).
-  Details are in the preprint.
+  Details are in the preprint (doi:10.5281/zenodo.25719536).
 
 SHA-256 of `results/tsbad_eva_official/Uni_BMPI_AD.csv`: `07288906f857d0dfc8a4ccd765a1dcb36116d68e5e1da696d24f919b1f095730`.
 
@@ -137,7 +137,9 @@ SHA-256 of `results/tsbad_eva_official/Uni_BMPI_AD.csv`: `07288906f857d0dfc8a4cc
   author = {Parfenovich, Dmitry},
   title  = {BMPI-AD: Univariate Time-Series Anomaly Detection with BMPI Pressure Operators},
   year   = {2026},
-  note   = {Preprint, Zenodo. DOI to be added}
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25719536},
+  note   = {Preprint}
 }
 ```
 
