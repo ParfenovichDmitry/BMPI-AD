@@ -22,7 +22,8 @@ configuration is frozen and identical for all series.
 | `results/tsbad_lockbox/` | Lockbox results on 320 held-out series: ranking, Wilcoxon tests, Friedman ranks, per-dataset table, two figures |
 | `results/tab/` | TAB results: all 1,635 univariate series, summary with confidence intervals, ablation on the 972 unseen series |
 | `results/runtime/` | Equal-condition timing of BMPI-AD and MSGeomAD on 94 TAB series (one process, same machine) |
-| `LICENSE` | Apache License 2.0 |
+| `paper/BMPI-AD_preprint_v1.pdf` | Preprint v1 (text and figures under CC BY 4.0) |
+| `LICENSE` | Apache License 2.0 (code) |
 
 Dependencies: `numpy`, `pandas`, `scipy`, `scikit-learn` (MiniBatchKMeans). All are already required by TSB-AD. Tested from a fresh clone with `pip install TSB-AD` on Python 3.13.
 
